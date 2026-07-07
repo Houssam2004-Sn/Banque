@@ -1,1 +1,2 @@
 print("Admin")
+print("Client")
